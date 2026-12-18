@@ -2,7 +2,7 @@
 
 ## 💻 Computer Science Student | Software & Web Developer | IT University Andoharanofotsy 🚀
 
-I'm Ny Hoavisoa Misandratra RANAIVOSON, a passionate third-year Computer Science student at IT University Andoharanofotsy in beautiful Madagascar. My journey in tech is fueled by a natural curiosity about how things work and a burning desire to craft innovative solutions for everyday challenges, especially within the dynamic IT landscape. I thrive on adapting to diverse projects, and I truly believe that ambitious endeavors flourish through solid teamwork. My ultimate goal? To continuously learn, grow, and apply new skills to genuinely improve lives, particularly here in my home country.
+I'm Ny Hoavisoa Misandratra RANAIVOSON, a passionate fifth-year Computer Science student at IT University Andoharanofotsy in beautiful Madagascar. My journey in tech is fueled by a natural curiosity about how things work and a burning desire to craft innovative solutions for everyday challenges, especially within the dynamic IT landscape. I thrive on adapting to diverse projects, and I truly believe that ambitious endeavors flourish through solid teamwork. My ultimate goal? To continuously learn, grow, and apply new skills to genuinely improve lives, particularly here in my home country.
 
 > *"Always learning, always building, always ready for a new challenge! My kingdom of code awaits..."*
 
